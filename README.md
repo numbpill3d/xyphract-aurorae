@@ -2,7 +2,7 @@
 
 hard-corner xyphract aurorae window decoration for kde plasma.
 
-![xyphract aurorae](screenshots/xyphract-aurorae.png)
+![xyphract aurorae](screenshots/xyphract-aurorae-kde-store-showcase.png)
 
 ## install
 
